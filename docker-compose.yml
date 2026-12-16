@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: eitb-task-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: eitb_user
+      POSTGRES_PASSWORD: eitb_password
+      POSTGRES_DB: task_management
+    ports:
+      - '5432:5432'
+    volumes:
+      - eitb_pg_data:/var/lib/postgresql/data
+
+volumes:
+  eitb_pg_data:
