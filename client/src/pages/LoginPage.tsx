@@ -5,7 +5,7 @@ import { z } from 'zod';
 import { Eye, EyeOff } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'sonner';
-import logo from '../assets/company-logo.jpg';
+import logo from '../assets/eitb-logo-horizontal.png';
 import { Input } from '../components/ui/Input';
 import { Button } from '../components/ui/Button';
 import { loginRequest } from '../services/authService';
@@ -52,7 +52,13 @@ export function LoginPage() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 via-white to-brand-50 px-4">
       <div className="w-full max-w-md rounded-2xl border border-slate-100 bg-white p-8 shadow-card">
-        <img src={logo} alt="Elephant in the Boardroom" className="mx-auto h-14 object-contain" />
+        <div className="mx-auto max-w-[280px] rounded-lg bg-black px-4 py-3">
+          <img
+            src={logo}
+            alt="Elephant in the Boardroom — We Dance to a Digital Pulse"
+            className="h-10 w-full object-contain"
+          />
+        </div>
         <h1 className="mt-6 text-center text-2xl font-bold text-slate-900">Sign in</h1>
         <p className="mt-1 text-center text-sm text-slate-500">
           Task and Issue Management System

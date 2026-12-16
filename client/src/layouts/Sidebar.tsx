@@ -6,7 +6,7 @@ import {
   Settings,
   Users,
 } from 'lucide-react';
-import logo from '../assets/company-logo.jpg';
+import logo from '../assets/eitb-logo-horizontal.png';
 import { cn } from '../utils/cn';
 import { useAppSelector } from '../hooks/useAppDispatch';
 import { Button } from '../components/ui/Button';
@@ -25,11 +25,14 @@ export function Sidebar() {
 
   return (
     <aside className="flex h-full w-64 shrink-0 flex-col border-r border-slate-200 bg-white px-4 py-5">
-      <div className="px-2">
-        <img src={logo} alt="Elephant in the Boardroom" className="h-12 w-auto object-contain" />
-        <p className="mt-1 text-[11px] leading-tight text-slate-500">
-          Elephant in the Boardroom
-        </p>
+      <div className="px-1">
+        <div className="rounded-lg bg-black px-2.5 py-2">
+          <img
+            src={logo}
+            alt="Elephant in the Boardroom — We Dance to a Digital Pulse"
+            className="h-9 w-full object-contain object-left"
+          />
+        </div>
       </div>
 
       <nav className="mt-8 space-y-1">
